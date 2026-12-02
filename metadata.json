@@ -1,0 +1,6 @@
+{
+  "name": "DilSe — Personalized Romantic Digital Gifts",
+  "description": "Create bespoke digital love surprises, interactive proposal pages, memory timelines, and animated keepsakes with private links, QR codes, and Razorpay checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
